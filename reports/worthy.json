@@ -1,0 +1,42 @@
+{
+  "site": "https://cubicle.kaca.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 89
+    },
+    {
+      "url": "/category/kantor/",
+      "score": 89
+    },
+    {
+      "url": "/category/toilet/",
+      "score": 89
+    },
+    {
+      "url": "/cubicle/",
+      "score": 90
+    },
+    {
+      "url": "/cubicle/kantor/",
+      "score": 91
+    },
+    {
+      "url": "/cubicle/toilet/",
+      "score": 94
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 89
+    },
+    {
+      "url": "/partisi/",
+      "score": 94
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 89
+    }
+  ]
+}
