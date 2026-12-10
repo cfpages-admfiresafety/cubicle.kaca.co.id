@@ -13,2438 +13,2055 @@
     },
     {
       "url": "/kantor-ambon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-balikpapan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-banda-aceh",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-bandar-lampung",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-bandung",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-banjar",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-banjarbaru",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-banjarmasin",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-batam",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-batang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-batu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bau-bau",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bekasi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bengkulu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bima",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-binjai",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bitung",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-blitar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-blora",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bogor",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bojonegoro",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bontang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-boyolali",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-brebes",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-bukit-tinggi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-cilacap",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-cilegon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-cimahi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-cirebon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-denpasar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-depok",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-dumai",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-gorontalo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-gresik",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-jakarta-barat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-jakarta-pusat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-jakarta-selatan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-jakarta-timur",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-jakarta-utara",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-jambi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-jayapura",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-jepara",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-kediri",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-kepulauan-seribu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-kudus",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-kupang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-lamongan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-langsa",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-lhokseumawe",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-lubuklinggau",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-lumajang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-madiun",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-magelang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-magetan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-makassar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-malang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-manado",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-mataram",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-medan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-metro",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-mojokerto",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-nganjuk",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-ngawi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pacitan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-padang-sidempuan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-padang",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-palangkaraya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-palembang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-palopo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-palu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pangkalpinang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-parepare",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pasuruan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pati",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pekalongan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pekanbaru",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pematangsiantar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-pontianak",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-prabumulih",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-probolinggo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-salatiga",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-samarinda",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-semarang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-serang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-sidoarjo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-singkawang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-solo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-sorong",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-sukabumi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-surabaya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-surakarta",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-tangerang-selatan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-tangerang",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-tanjungbalai",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-tanjungpinang",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/kantor-tarakan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-tasikmalaya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-tebingtinggi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-tegal",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-ternate",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kantor-tuban",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-ambon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-balikpapan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-banda-aceh",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bandar-lampung",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bandung",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-banjar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-banjarbaru",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-banjarmasin",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-batam",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-batang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-batu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bau-bau",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bekasi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bengkulu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bima",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-binjai",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bitung",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-blitar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-blora",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bogor",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bojonegoro",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bontang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-boyolali",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-brebes",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-bukit-tinggi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-cilacap",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-cilegon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-cimahi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-cirebon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-denpasar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-depok",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-dumai",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-gorontalo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-gresik",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-jakarta-barat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-jakarta-pusat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-jakarta-selatan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-jakarta-timur",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-jakarta-utara",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-jambi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-jayapura",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-jepara",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-kediri",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-kepulauan-seribu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-kudus",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-kupang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-lamongan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-langsa",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-lhokseumawe",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-lubuklinggau",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-lumajang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-madiun",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-magelang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-magetan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-makassar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-malang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-manado",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-mataram",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-medan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-metro",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-mojokerto",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-nganjuk",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-ngawi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pacitan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-padang-sidempuan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-padang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-palangkaraya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-palembang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-palopo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-palu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pangkalpinang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-parepare",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pasuruan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pati",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pekalongan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pekanbaru",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pematangsiantar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-pontianak",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-prabumulih",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-probolinggo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-salatiga",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-samarinda",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-semarang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-serang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-sidoarjo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-singkawang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-solo",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-sorong",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-sukabumi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-surabaya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-surakarta",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tangerang-selatan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-tangerang",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/toilet-tanjungbalai",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tanjungpinang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tarakan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tasikmalaya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tebingtinggi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tegal",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-ternate",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-tuban",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/toilet-yogyakarta",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {

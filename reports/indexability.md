@@ -20,217 +20,217 @@
 | URL | Score | Verdict | Failing checks |
 |---|---:|---|---|
 | `/` | 84 | NOT-INDEXABLE | canonical, sitemap |
-| `/berita/` | 89 | WORTHY | sitemap, meta_description, images_alt |
-| `/category/kantor/` | 89 | WORTHY | sitemap, meta_description, images_alt |
-| `/category/toilet/` | 89 | WORTHY | sitemap, meta_description, images_alt |
-| `/cubicle/` | 90 | WORTHY | sitemap, title |
-| `/cubicle/kantor/` | 91 | WORTHY | sitemap, meta_description |
+| `/berita/` | 94 | WORTHY | sitemap |
+| `/category/kantor/` | 94 | WORTHY | sitemap |
+| `/category/toilet/` | 94 | WORTHY | sitemap |
+| `/cubicle/` | 94 | WORTHY | sitemap |
+| `/cubicle/kantor/` | 94 | WORTHY | sitemap |
 | `/cubicle/toilet/` | 94 | WORTHY | sitemap |
-| `/kantor-ambon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-balikpapan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-banda-aceh` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bandar-lampung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bandung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-banjar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-banjarbaru` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-banjarmasin` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-batam` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-batang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-batu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bau-bau` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bekasi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bengkulu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bima` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-binjai` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bitung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-blitar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-blora` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bogor` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bojonegoro` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bontang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-boyolali` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-brebes` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-bukit-tinggi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-cilacap` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-cilegon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-cimahi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-cirebon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-denpasar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-depok` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-dumai` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-gorontalo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-gresik` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jakarta-barat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jakarta-pusat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jakarta-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jakarta-timur` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jakarta-utara` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jambi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jayapura` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-jepara` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-kediri` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-kepulauan-seribu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-kudus` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-kupang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-lamongan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-langsa` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-lhokseumawe` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-lubuklinggau` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-lumajang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-madiun` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-magelang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-magetan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-makassar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-malang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-manado` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-mataram` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-medan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-metro` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-mojokerto` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-nganjuk` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-ngawi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pacitan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-padang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-padang-sidempuan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-palangkaraya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-palembang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-palopo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-palu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pangkalpinang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-parepare` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pasuruan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pati` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pekalongan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pekanbaru` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pematangsiantar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-pontianak` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-prabumulih` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-probolinggo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-salatiga` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-samarinda` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-semarang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-serang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-sidoarjo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-singkawang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-solo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-sorong` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-sukabumi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-surabaya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-surakarta` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tangerang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tangerang-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tanjungbalai` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tanjungpinang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tarakan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tasikmalaya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tebingtinggi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tegal` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-ternate` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/kantor-tuban` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
+| `/kantor-ambon` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-balikpapan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-banda-aceh` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-bandar-lampung` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-bandung` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-banjar` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-banjarbaru` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-banjarmasin` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-batam` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-batang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-batu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bau-bau` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bekasi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bengkulu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bima` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-binjai` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bitung` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-blitar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-blora` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bogor` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bojonegoro` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bontang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-boyolali` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-brebes` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-bukit-tinggi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-cilacap` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-cilegon` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-cimahi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-cirebon` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-denpasar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-depok` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-dumai` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-gorontalo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-gresik` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-jakarta-barat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-jakarta-pusat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-jakarta-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-jakarta-timur` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-jakarta-utara` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-jambi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-jayapura` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-jepara` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-kediri` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-kepulauan-seribu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-kudus` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-kupang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-lamongan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-langsa` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-lhokseumawe` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-lubuklinggau` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-lumajang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-madiun` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-magelang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-magetan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-makassar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-malang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-manado` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-mataram` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-medan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-metro` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-mojokerto` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-nganjuk` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-ngawi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pacitan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-padang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-padang-sidempuan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-palangkaraya` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-palembang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-palopo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-palu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pangkalpinang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-parepare` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pasuruan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pati` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pekalongan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pekanbaru` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pematangsiantar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-pontianak` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-prabumulih` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-probolinggo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-salatiga` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-samarinda` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-semarang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-serang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-sidoarjo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-singkawang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-solo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-sorong` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-sukabumi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-surabaya` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-surakarta` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-tangerang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-tangerang-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-tanjungbalai` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-tanjungpinang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/kantor-tarakan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-tasikmalaya` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-tebingtinggi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-tegal` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-ternate` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/kantor-tuban` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
 | `/kontak-kami/` | 89 | WORTHY | sitemap, word_count |
 | `/partisi/` | 94 | WORTHY | sitemap |
 | `/tentang-kami/` | 89 | WORTHY | sitemap, word_count |
-| `/toilet-ambon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-balikpapan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-banda-aceh` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bandar-lampung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bandung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-banjar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-banjarbaru` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-banjarmasin` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-batam` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-batang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-batu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bau-bau` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bekasi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bengkulu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bima` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-binjai` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bitung` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-blitar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-blora` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bogor` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bojonegoro` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bontang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-boyolali` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-brebes` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-bukit-tinggi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-cilacap` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-cilegon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-cimahi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-cirebon` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-denpasar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-depok` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-dumai` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-gorontalo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-gresik` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jakarta-barat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jakarta-pusat` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jakarta-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jakarta-timur` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jakarta-utara` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jambi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jayapura` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-jepara` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-kediri` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-kepulauan-seribu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-kudus` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-kupang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-lamongan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-langsa` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-lhokseumawe` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-lubuklinggau` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-lumajang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-madiun` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-magelang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-magetan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-makassar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-malang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-manado` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-mataram` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-medan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-metro` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-mojokerto` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-nganjuk` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-ngawi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pacitan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-padang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-padang-sidempuan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-palangkaraya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-palembang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-palopo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-palu` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pangkalpinang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-parepare` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pasuruan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pati` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pekalongan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pekanbaru` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pematangsiantar` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-pontianak` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-prabumulih` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-probolinggo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-salatiga` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-samarinda` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-semarang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-serang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-sidoarjo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-singkawang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-solo` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-sorong` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-sukabumi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-surabaya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-surakarta` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tangerang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tangerang-selatan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tanjungbalai` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tanjungpinang` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tarakan` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tasikmalaya` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tebingtinggi` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tegal` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-ternate` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-tuban` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
-| `/toilet-yogyakarta` | 71 | FIX-FIRST | sitemap, indegree, click_depth, title, images_alt |
+| `/toilet-ambon` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-balikpapan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-banda-aceh` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bandar-lampung` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bandung` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-banjar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-banjarbaru` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-banjarmasin` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-batam` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-batang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-batu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bau-bau` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bekasi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bengkulu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bima` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-binjai` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bitung` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-blitar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-blora` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bogor` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bojonegoro` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bontang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-boyolali` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-brebes` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-bukit-tinggi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-cilacap` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-cilegon` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-cimahi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-cirebon` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-denpasar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-depok` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-dumai` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-gorontalo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-gresik` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-jakarta-barat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-jakarta-pusat` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-jakarta-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-jakarta-timur` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-jakarta-utara` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-jambi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-jayapura` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-jepara` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-kediri` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-kepulauan-seribu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-kudus` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-kupang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-lamongan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-langsa` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-lhokseumawe` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-lubuklinggau` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-lumajang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-madiun` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-magelang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-magetan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-makassar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-malang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-manado` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-mataram` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-medan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-metro` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-mojokerto` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-nganjuk` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-ngawi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pacitan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-padang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-padang-sidempuan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-palangkaraya` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-palembang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-palopo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-palu` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pangkalpinang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-parepare` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pasuruan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pati` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pekalongan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pekanbaru` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pematangsiantar` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-pontianak` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-prabumulih` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-probolinggo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-salatiga` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-samarinda` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-semarang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-serang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-sidoarjo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-singkawang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-solo` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-sorong` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-sukabumi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-surabaya` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-surakarta` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tangerang` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-tangerang-selatan` | 74 | FIX-FIRST | sitemap, indegree, click_depth, title |
+| `/toilet-tanjungbalai` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tanjungpinang` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tarakan` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tasikmalaya` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tebingtinggi` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tegal` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-ternate` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-tuban` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
+| `/toilet-yogyakarta` | 78 | FIX-FIRST | sitemap, indegree, click_depth |
 | `/wp-content/uploads/wp-file-manager-pro/fm_backup/` | 52 | NOT-INDEXABLE | canonical, sitemap, indegree, click_depth, word_count, title, meta_description, structured_data |
 | `/wp-content/uploads/wpforms/cache/` | 52 | NOT-INDEXABLE | canonical, sitemap, indegree, click_depth, word_count, title, meta_description, structured_data |
